@@ -5,20 +5,26 @@
 </p>
 
 <p align="center">
-  <a href="https://jasmondsworks.me"><img src="https://img.shields.io/badge/Portfolio-jasmondsworks.me-2563EB?style=for-the-badge" alt="Portfolio" /></a>
-  <img src="https://img.shields.io/badge/Experience-3%2B%20years-0f172a?style=for-the-badge" alt="Experience" />
-  <img src="https://img.shields.io/badge/Jasmonds%20Studio-Software%20Agency-0f172a?style=for-the-badge" alt="Jasmonds Studio" />
+  <a href="https://jasmondsworks.me"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge" alt="Portfolio" /></a>
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/3%2B%20Years%20Experience-2563EB?style=for-the-badge" alt="3+ Years Experience" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/Jasmonds%20Studio-2563EB?style=for-the-badge" alt="Jasmonds Studio" />
 </p>
 
 I'm Obafemi, a full stack software engineer with 3+ years of experience building end-to-end systems from logistics, device management, multi tenant platforms and payments, owning everything from the database/API/webhooks to the frontend states and user experience.
 
 <br />
 
-## Stack
+## Tech Stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,c,cpp,go,react,nextjs,tailwind,nodejs,nestjs,postgres,prisma,supabase,docker,aws&perline=8" alt="Stack" />
-</p>
+| | |
+| :--- | :--- |
+| **Languages** | <img src="https://skillicons.dev/icons?i=ts,js" alt="TypeScript, JavaScript" /><br />TypeScript, JavaScript |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind" alt="React, Next.js, Tailwind CSS" /><br />React, Next.js, Tailwind CSS |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,nestjs" alt="Node.js, NestJS" /><br />Node.js, NestJS, REST APIs, Webhooks |
+| **Database** | <img src="https://skillicons.dev/icons?i=postgres,prisma,supabase" alt="PostgreSQL, Prisma, Supabase" /><br />PostgreSQL, Prisma, Supabase |
+| **DevOps** | <img src="https://skillicons.dev/icons?i=docker,aws" alt="Docker, AWS" /><br />Docker, AWS EC2, CI/CD |
 
 <br />
 
