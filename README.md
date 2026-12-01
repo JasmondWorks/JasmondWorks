@@ -23,7 +23,7 @@ I'm Obafemi, a full stack software engineer with 3+ years of experience building
 | **Languages** | <img src="https://skillicons.dev/icons?i=ts,js" alt="TypeScript, JavaScript" /><br />TypeScript, JavaScript |
 | **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind" alt="React, Next.js, Tailwind CSS" /><br />React, Next.js, Tailwind CSS |
 | **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,nestjs" alt="Node.js, NestJS" /><br />Node.js, NestJS, REST APIs, Webhooks |
-| **Database** | <img src="https://skillicons.dev/icons?i=postgres,prisma,supabase" alt="PostgreSQL, Prisma, Supabase" /><br />PostgreSQL, Prisma, Supabase |
+| **Database** | <img src="https://skillicons.dev/icons?i=postgres,mongodb,prisma,supabase" alt="PostgreSQL, MongoDB, Prisma, Supabase" /><br />PostgreSQL, MongoDB, Prisma, Supabase |
 | **DevOps** | <img src="https://skillicons.dev/icons?i=docker,aws" alt="Docker, AWS" /><br />Docker, AWS EC2, CI/CD |
 
 <br />
