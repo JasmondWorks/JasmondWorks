@@ -1,11 +1,11 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0f172a,100:2563eb&text=Obafemi%20Olorede&fontColor=ffffff&fontSize=44&fontAlignY=38&desc=Full%20Stack%20Software%20Engineer&descAlignY=58&descSize=18" width="100%" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0f172a,100:3b82f6&text=Obafemi%20Olorede&fontColor=ffffff&fontSize=44&fontAlignY=38&desc=Full%20Stack%20Software%20Engineer&descAlignY=58&descSize=18" width="100%" alt="header" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=2563EB&center=true&vCenter=true&width=600&lines=Logistics+platforms;Device+management+systems;Multi-tenant+platforms;Payments+and+webhooks;Database+to+API+to+UX" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=60A5FA&center=true&vCenter=true&width=600&lines=Logistics+platforms;Device+management+systems;Multi-tenant+platforms;Payments+and+webhooks;Database+to+API+to+UX" alt="typing" />
 </p>
 
 <p align="center">
-  <a href="https://jasmondsworks.me"><img src="https://img.shields.io/badge/View%20Portfolio%20%E2%86%97-2563EB?style=for-the-badge" alt="View Portfolio" /></a>
+  <a href="https://jasmondsworks.me"><img src="https://img.shields.io/badge/View%20Portfolio%20%E2%86%97-3B82F6?style=for-the-badge" alt="View Portfolio" /></a>
 </p>
 
 <p align="center">
@@ -40,7 +40,7 @@ I'm Obafemi, a full stack software engineer with 3+ years of experience building
 
 <p align="center">
   <a href="https://seamlesspoint.ng">
-    <img src="https://img.shields.io/badge/Seamlesspoint-All--in--one%20logistics%20platform-2563EB?style=for-the-badge" alt="Seamlesspoint" />
+    <img src="https://img.shields.io/badge/Seamlesspoint-All--in--one%20logistics%20platform-3B82F6?style=for-the-badge" alt="Seamlesspoint" />
   </a>
 </p>
 
@@ -59,4 +59,4 @@ An all-in-one logistics platform that aggregates courier services, built from sc
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=JasmondWorks&hide_border=true&ring=2563EB&fire=2563EB&currStreakLabel=2563EB" alt="Streak" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:2563eb,100:0f172a&section=footer" width="100%" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:3b82f6,100:0f172a&section=footer" width="100%" alt="footer" />
