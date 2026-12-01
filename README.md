@@ -52,6 +52,6 @@ An all-in-one logistics platform that aggregates courier services, built from sc
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=JasmondWorks&hide_border=true&ring=2563EB&fire=2563EB&currStreakLabel=2563EB" alt="Streak" />
+  <br />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:3b82f6,100:0f172a&section=footer" width="100%" alt="footer" />
 </p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:3b82f6,100:0f172a&section=footer" width="100%" alt="footer" />
