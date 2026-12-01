@@ -7,9 +7,14 @@
 <p align="center">
   <a href="https://jasmondsworks.me"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge" alt="Portfolio" /></a>
   &nbsp;&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/3%2B%20Years%20Experience-2563EB?style=for-the-badge" alt="3+ Years Experience" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/Jasmonds%20Studio-2563EB?style=for-the-badge" alt="Jasmonds Studio" />
+
+  <p align="center">
+  <a href="https://jasmondsworks.me"><img src="https://img.shields.io/badge/View%20Portfolio%20%E2%86%97-2563EB?style=for-the-badge" alt="View Portfolio" /></a>
+</p>
+
+<p align="center">
+  <b>3+ years of experience</b> &nbsp;|&nbsp; <b>Jasmonds Studio, software agency</b>
+</p>
 </p>
 
 I'm Obafemi, a full stack software engineer with 3+ years of experience building end-to-end systems from logistics, device management, multi tenant platforms and payments, owning everything from the database/API/webhooks to the frontend states and user experience.
