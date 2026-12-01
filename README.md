@@ -16,6 +16,14 @@ I'm Obafemi, a full stack software engineer with 3+ years of experience building
 
 <br />
 
+## Now
+
+| Jasmonds Studio | Prime Church | Learning |
+| :--- | :--- | :--- |
+| Software engineering agency. We take client and business builds from start to finish, with everyone involved kept in the loop. | Full-stack engineer on a multi-tenant church platform with a NestJS backend. | Golang, DSA, React Native, backend architecture. |
+
+<br />
+
 ## Tech Stack
 
 | | |
@@ -28,14 +36,6 @@ I'm Obafemi, a full stack software engineer with 3+ years of experience building
 
 <br />
 
-## Now
-
-| Jasmonds Studio | Prime Church | Learning |
-| :--- | :--- | :--- |
-| Software engineering agency. We take client and business builds from start to finish, with everyone involved kept in the loop. | Full-stack engineer on a multi-tenant church platform with a NestJS backend. | Golang, DSA, React Native, backend architecture. |
-
-<br />
-
 ## Selected work
 
 <p align="center">
@@ -45,6 +45,16 @@ I'm Obafemi, a full stack software engineer with 3+ years of experience building
 </p>
 
 An all-in-one logistics platform that aggregates courier services, built from scratch for a client.
+
+<br />
+
+## Get in touch
+
+<p align="center">
+  <a href="mailto:obafemiolorede@gmail.com"><img src="https://img.shields.io/badge/Email-3B82F6?style=for-the-badge" alt="Email" /></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/obafemi-olorede"><img src="https://img.shields.io/badge/LinkedIn-3B82F6?style=for-the-badge" alt="LinkedIn" /></a>
+</p>
 
 <br />
 
